@@ -1,0 +1,1 @@
+python -m jee_pyq.main $args
